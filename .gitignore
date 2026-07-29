@@ -12,6 +12,9 @@ dist
 dist-ssr
 *.local
 
+# Secret key, used only by the local seed script — never commit
+.env.seed
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
